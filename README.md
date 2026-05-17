@@ -1,16 +1,3 @@
-From Kernel Regression to Attention Mechanisms
-
-A geometric interpretation of modern attention mechanisms through the lens of nonlinear kernel regression, adaptive filtering, and differential geometry.
-
-This repository contains a seminar presentation developed as part of the Geometric Computer Vision course at the Technion, based on Peyman Milanfar’s tutorial:
-
-“From Kernel Regression to Attention Mechanisms – A six decade journey (1960–2020)”
-
-Overview
-
-The presentation explores the mathematical and conceptual evolution of:
-
-Kernel Regression
 # From Kernel Regression to Attention Mechanisms
 
 A geometric interpretation of modern attention mechanisms through the lens of nonlinear kernel regression, adaptive filtering, and differential geometry.
